@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 225 25% 97%;
+    --foreground: 224 40% 10%;
+
+    --card: 0 0% 100% / 0.6;
+    --card-foreground: 224 40% 10%;
+
+    --popover: 0 0% 100% / 0.8;
+    --popover-foreground: 224 40% 10%;
+
+    --primary: 243 75% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 94%;
+    --secondary-foreground: 224 40% 10%;
+
+    --muted: 220 20% 94%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 270 60% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 243 75% 59%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100% / 0.5;
+    --sidebar-foreground: 224 40% 10%;
+    --sidebar-primary: 243 75% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 243 75% 59% / 0.08;
+    --sidebar-accent-foreground: 243 75% 59%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 243 75% 59%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(243, 75%, 59%), hsl(270, 60%, 58%));
+    --gradient-hero: linear-gradient(135deg, hsl(225, 25%, 97%), hsl(243, 75%, 59% / 0.05));
+    --glass-bg: hsl(0 0% 100% / 0.55);
+    --glass-border: hsl(0 0% 100% / 0.3);
+    --glass-shadow: 0 8px 32px hsl(243, 75%, 59% / 0.08);
+  }
+
+  .dark {
+    --background: 224 40% 6%;
+    --foreground: 220 20% 94%;
+
+    --card: 224 30% 12% / 0.6;
+    --card-foreground: 220 20% 94%;
+
+    --popover: 224 30% 12% / 0.8;
+    --popover-foreground: 220 20% 94%;
+
+    --primary: 243 75% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 224 20% 16%;
+    --secondary-foreground: 220 20% 94%;
+
+    --muted: 224 20% 16%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 270 60% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 60% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 80% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 224 20% 18%;
+    --input: 224 20% 18%;
+    --ring: 243 75% 65%;
+
+    --sidebar-background: 224 30% 8% / 0.7;
+    --sidebar-foreground: 220 20% 94%;
+    --sidebar-primary: 243 75% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 243 75% 65% / 0.12;
+    --sidebar-accent-foreground: 243 75% 65%;
+    --sidebar-border: 224 20% 18%;
+    --sidebar-ring: 243 75% 65%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(243, 75%, 65%), hsl(270, 60%, 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(224, 40%, 6%), hsl(243, 75%, 65% / 0.08));
+    --glass-bg: hsl(224 30% 12% / 0.55);
+    --glass-border: hsl(224 20% 20% / 0.4);
+    --glass-shadow: 0 8px 32px hsl(0, 0%, 0% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .glass-subtle {
+    background: var(--glass-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
